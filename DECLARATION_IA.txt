@@ -1,0 +1,13 @@
+L'IA lors de ce projet à été utilisé pour : 
+- La finalisation de la rédaction du Wiki
+- Assistance pour la correction du français
+- Assistance pour les messages de commit
+- Structuration du README.md
+- Structuration du projet et plan
+- Compréhension des demandes du projet
+
+
+L'IA lors de ce projet N'A PAS été utilisé pour :
+- Rédiger les postes du blogues
+- Prendre des décisions ultimement importantes pour ce projet
+- Laisser tout au vibe coding
